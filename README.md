@@ -1,7 +1,7 @@
 # Biased noise QEC: stabilizer algebra, decoding and logical error rates
 
 > [!NOTE]
-> Code rewritten and cleaned up in December 2026. AI assistance was used for code cleanup, debugging, and refinement of the notebook's Markdown documentation.
+> Code rewritten and cleaned up in December 2026. AI assistance was used for debugging, and refinement of the notebook's Markdown documentation.
 
 Cat qubits have phase flips that are much more likely than bit flips (see [cat-qubit-noise-bias](https://github.com/Ata-Azizi/cat-qubit-noise-bias)). This notebook looks at what that bias means for error correction: a small stabilizer algebra in the binary symplectic picture, and Stim memory experiments under Z biased Pauli noise, decoded with PyMatching and BP-OSD.
 
